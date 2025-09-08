@@ -1,0 +1,63 @@
+- name: Algorand Hub
+  columns:
+    - size: small
+      widgets:
+        - type: group
+          widgets:
+            - type: videos
+              title: Algodevs
+              style: vertical-list
+              collapse-after: 14
+              channels: 
+                - UCsda5E-IaXyUi8dzauyXypA
+            - type: videos
+              title: Algorand Foundation
+              style: vertical-list
+              collapse-after: 14
+              channels: 
+                - UCYqAUajjZd0PuHyHslY_8Ww
+    - size: full
+      widgets:
+        - type: group
+          widgets: 
+            - type: repository
+              title: algokit-cli
+              repository: algorandfoundation/algokit-cli
+              token: ${GITHUB_TOKEN}
+            - type: repository
+              title: puya
+              repository: algorandfoundation/puya
+              token: ${GITHUB_TOKEN}
+            - type: repository
+              title: puya-ts
+              repository: algorandfoundation/puya-ts
+              token: ${GITHUB_TOKEN}
+            - type: repository
+              title: Algorand-Rust-FFIs
+              repository: algorandfoundation/Algorand-Rust-FFIs
+              token: ${GITHUB_TOKEN}
+        - type: group
+          widgets: 
+            - type: reddit
+              subreddit: AlgorandOfficial
+              show-thumbnails: true 
+            - type: reddit 
+              subreddit: Algorand
+              show-thumbnails: true 
+            - type: reddit
+              subreddit: Tinyman
+              show-thumbnails: true
+            - type: reddit
+              subreddit: Vestigefi
+              show-thumbnails: true
+            - type: reddit
+              subreddit: FolksFinance
+              show-thumbnails: true
+    - size: small
+      widgets:
+        - type: videos
+          title: Awesome Algorand
+          style: vertical-list 
+          collapse-after: 14
+          channels: 
+            - UC6_LMKqUqKgatKydAYSI6xg
